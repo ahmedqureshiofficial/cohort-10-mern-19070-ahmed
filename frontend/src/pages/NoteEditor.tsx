@@ -16,7 +16,6 @@ function NoteEditor() {
   return (
     <div>
       <h1>Create New Note</h1>
-
       <form onSubmit={handleSave}>
         <input
           type="text"

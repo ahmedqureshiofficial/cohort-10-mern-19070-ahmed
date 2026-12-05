@@ -11,7 +11,6 @@ interface Note {
 
 function Dashboard() {
   const navigate = useNavigate()
-
   const [notes, setNotes] = useState<Note[]>([
     { id: 1, title: 'My First Note', content: 'I am learning React.' },
     { id: 2, title: 'My Second Note', content: 'Today I learned about props.' },
@@ -26,11 +25,9 @@ function Dashboard() {
     <div>
       <Navbar />
       <h1>My Notes</h1>
-
       <button onClick={() => navigate('/note-editor')}>
         + Create New Note
       </button>
-
       {notes.map((note) => (
         <NoteCard
           key={note.id}
